@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">InnoClassroom</string>
+    <string name="SSU">InnoClassroom</string>
+    <string name="Greet">Hello! Welcome to</string>
+    <string name="subGreet">Your one-stop platform for managing assignments, accessing resources, and staying updated with school news.</string>
+    <string name="calendar">Calendar</string>
+    <string name="todolist">ToDo List</string>
+    <string name="note">Notes</string>
+    <string name="ssu">SAMAR STATE UNIVERSITY</string>
+    <string name="landing_welcome">Welcome to InnoClassroom!</string>
+    <string name="landing_sub">Introducing the InnoClassroom, \nthe ultimate tool for enhancing your educational experience at our school. This app is designed exclusively for the SSU InfoTech community, offering a streamlined platform to manage assignments, participate in discussions, access resources, and stay informed about school news. With the InnoClassroom, everything you need for your classes is organized and easily accessible, helping you stay connected and engaged with your coursework and peers. Embrace a new way of learning that’s tailored to the unique needs of our school with the InnoClassroom.</string>
+    <string name="no_account">Dont have an account?</string>
+    <string name="sign_up">Sign Up"</string>
+    <string name="notification">Notifications</string>
+    <string name="addsub">Add Subject</string>
+    <string name="month">June 2024</string>
+    <string name="description">Description</string>
+    <string name="instructor">Mr. Erickson Niego</string>
+    <string name="hci_101">HCI 101</string>
+    <string name="human_computer_interaction">HUMAN COMPUTER INTERACTION</string>
+    <string name="already_have_an_account">Already have an account?</string>
+    <string name="register">Register</string>
+    <string name="announcement">Announcement</string>
+    <string name="navigation_drawer_open">open</string>
+    <string name="navigation_drawer_close">close</string>
+    <string name="class_section"><![CDATA[Course - Year&Section]]></string>
+    <string name="help_feedback"><![CDATA[Help & Feedback]]></string>
+    <string name="log_out">Log Out</string>
+    <string name="classwork">Classwork</string>
+    <string name="files">Files</string>
+    <string name="q_a"><![CDATA[Q&A]]></string>
+    <string name="add_subject">Add Subject</string>
+    <string name="open">Open Drawer</string>
+    <string name="close">Close Drawer</string>
+
+
+</resources>
